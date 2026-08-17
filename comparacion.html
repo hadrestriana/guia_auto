@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tipos de Carros | Comparación</title>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+
+<style>
+  :root{
+    --azul-oscuro:#0f1b2b;
+    --azul:#1f3a5f;
+    --verde:#2e9e5b;
+    --rojo:#d64545;
+    --naranja:#ff6b35;
+    --gris-claro:#f4f6f8;
+    --texto:#22303f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:'Segoe UI', Arial, sans-serif;
+    color:var(--texto);
+    background:var(--gris-claro);
+    line-height:1.6;
+  }
+  header{
+    background:var(--azul-oscuro);
+    color:#fff;
+    padding:18px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+  }
+  header h1{font-size:1.5rem; letter-spacing:.5px;}
+  header h1 span{color:var(--verde);}
+  nav a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:26px;
+    font-weight:500;
+    transition:color .2s;
+  }
+  nav a:hover{color:var(--verde);}
+
+  .titulo-pagina{
+    text-align:center;
+    padding:50px 5% 10px;
+  }
+  .titulo-pagina h2{color:var(--azul); font-size:2.1rem; margin-bottom:10px;}
+  .titulo-pagina p{color:#5a6675; max-width:650px; margin:0 auto;}
+
+  section.contenido{
+    max-width:1100px;
+    margin:0 auto;
+    padding:40px 5% 30px;
+  }
+
+  .grid3{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(300px,1fr));
+    gap:24px;
+    margin-bottom:60px;
+  }
+  .panel{
+    background:#fff;
+    border-radius:10px;
+    box-shadow:0 4px 14px rgba(0,0,0,.08);
+    overflow:hidden;
+  }
+  .panel-header{
+    padding:16px 20px;
+    color:#fff;
+    font-weight:700;
+    font-size:1.15rem;
+  }
+  .panel-header.combustion{background:#c65a2c;}
+  .panel-header.electrico{background:var(--verde);}
+  .panel-header.hibrido{background:var(--azul);}
+
+  .panel-body{padding:18px 20px;}
+  .panel-body h5{
+    font-size:.85rem;
+    text-transform:uppercase;
+    letter-spacing:.5px;
+    margin:14px 0 8px;
+    color:#8a97a5;
+  }
+  .panel-body h5:first-child{margin-top:0;}
+  .panel-body ul{list-style:none;}
+  .panel-body li{
+    font-size:.9rem;
+    margin-bottom:7px;
+    padding-left:20px;
+    position:relative;
+    color:#3d4a58;
+  }
+  .panel-body li.ventaja::before{
+    content:"✓";
+    position:absolute; left:0;
+    color:var(--verde);
+    font-weight:700;
+  }
+  .panel-body li.desventaja::before{
+    content:"✕";
+    position:absolute; left:0;
+    color:var(--rojo);
+    font-weight:700;
+  }
+
+  h3.subtitulo{
+    font-size:1.6rem;
+    color:var(--azul);
+    text-align:center;
+    margin-bottom:30px;
+  }
+
+  table.diferencias{
+    width:100%;
+    border-collapse:collapse;
+    background:#fff;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 14px rgba(0,0,0,.08);
+    margin-bottom:60px;
+    font-size:.92rem;
+  }
+  table.diferencias th, table.diferencias td{
+    padding:14px 16px;
+    text-align:left;
+    border-bottom:1px solid #eaeef2;
+  }
+  table.diferencias th{
+    background:var(--azul-oscuro);
+    color:#fff;
+    font-weight:600;
+  }
+  table.diferencias tr:last-child td{border-bottom:none;}
+  table.diferencias tr:nth-child(even){background:#fafbfc;}
+  table.diferencias td:first-child{font-weight:600; color:var(--azul);}
+
+  .nota{
+    background:#fff8e6;
+    border-left:4px solid #f0b429;
+    padding:16px 20px;
+    border-radius:6px;
+    font-size:.9rem;
+    color:#6b5a1e;
+    margin-bottom:50px;
+  }
+
+  footer{
+    background:var(--azul-oscuro);
+    color:#c7d0da;
+    text-align:center;
+    padding:22px 5%;
+    font-size:.88rem;
+  }
+
+  @media(max-width:600px){
+    header{flex-direction:column; gap:10px;}
+    table.diferencias{font-size:.8rem;}
+    table.diferencias th, table.diferencias td{padding:10px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Guía<span>Auto</span></h1>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="comparacion.html">Comparación</a>
+    <a href="consejos.html">Consejos</a>
+  </nav>
+</header>
+
+<div class="titulo-pagina">
+  <h2>Ventajas, desventajas y diferencias</h2>
+  <p>Un vistazo detallado a cómo se comporta cada tecnología en el día a día.</p>
+</div>
+
+<section class="contenido">
+
+  <div class="grid3">
+    <div class="panel">
+      <div class="panel-header combustion">🔥 A Combustión</div>
+      <div class="panel-body">
+        <h5>Ventajas</h5>
+        <ul>
+          <li class="ventaja">Amplia red de estaciones de servicio en todo el país</li>
+          <li class="ventaja">Repostar toma solo minutos</li>
+          <li class="ventaja">Mayor autonomía en viajes largos</li>
+          <li class="ventaja">Repuestos y talleres accesibles y económicos</li>
+        </ul>
+        <h5>Desventajas</h5>
+        <ul>
+          <li class="desventaja">Mayor emisión de gases contaminantes</li>
+          <li class="desventaja">Costo de combustible más alto a largo plazo</li>
+          <li class="desventaja">Más piezas móviles: mayor mantenimiento</li>
+          <li class="desventaja">Motores más ruidosos</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-header electrico">⚡ Eléctricos</div>
+      <div class="panel-body">
+        <h5>Ventajas</h5>
+        <ul>
+          <li class="ventaja">Cero emisiones directas</li>
+          <li class="ventaja">Costo por kilómetro más bajo (electricidad vs gasolina)</li>
+          <li class="ventaja">Mantenimiento simplificado (menos piezas móviles)</li>
+          <li class="ventaja">Conducción silenciosa y suave</li>
+        </ul>
+        <h5>Desventajas</h5>
+        <ul>
+          <li class="desventaja">Red de carga aún limitada en muchas zonas</li>
+          <li class="desventaja">Tiempo de carga mayor que repostar combustible</li>
+          <li class="desventaja">Autonomía puede reducirse en trayectos largos</li>
+          <li class="desventaja">Precio de compra inicial más alto</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-header hibrido">🔋 Híbridos</div>
+      <div class="panel-body">
+        <h5>Ventajas</h5>
+        <ul>
+          <li class="ventaja">Menor consumo de combustible que uno tradicional</li>
+          <li class="ventaja">No dependen de estaciones de carga</li>
+          <li class="ventaja">Buena opción de transición hacia lo eléctrico</li>
+          <li class="ventaja">Recuperan energía al frenar</li>
+        </ul>
+        <h5>Desventajas</h5>
+        <ul>
+          <li class="desventaja">Mecánica más compleja (dos sistemas en uno)</li>
+          <li class="desventaja">Mantenimiento puede ser más especializado</li>
+          <li class="desventaja">Precio superior a un combustión equivalente</li>
+          <li class="desventaja">Beneficio ambiental menor que un eléctrico puro</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="subtitulo">Diferencias clave lado a lado</h3>
+  <table class="diferencias">
+    <tr>
+      <th>Característica</th>
+      <th>Combustión</th>
+      <th>Eléctrico</th>
+      <th>Híbrido</th>
+    </tr>
+    <tr>
+      <td>Fuente de energía</td>
+      <td>Gasolina o diésel</td>
+      <td>Batería eléctrica</td>
+      <td>Combustible + batería</td>
+    </tr>
+    <tr>
+      <td>Emisiones</td>
+      <td>Altas</td>
+      <td>Ninguna (directa)</td>
+      <td>Reducidas</td>
+    </tr>
+    <tr>
+      <td>Tiempo de "recarga"</td>
+      <td>3–5 minutos (repostaje)</td>
+      <td>30 min a varias horas</td>
+      <td>3–5 minutos (repostaje)</td>
+    </tr>
+    <tr>
+      <td>Autonomía típica</td>
+      <td>500–700 km</td>
+      <td>250–450 km</td>
+      <td>700–900 km</td>
+    </tr>
+    <tr>
+      <td>Mantenimiento</td>
+      <td>Frecuente</td>
+      <td>Bajo</td>
+      <td>Moderado</td>
+    </tr>
+    <tr>
+      <td>Costo inicial</td>
+      <td>Bajo–Medio</td>
+      <td>Alto</td>
+      <td>Medio–Alto</td>
+    </tr>
+    <tr>
+      <td>Infraestructura necesaria</td>
+      <td>Estaciones de servicio</td>
+      <td>Puntos de carga</td>
+      <td>Estaciones de servicio</td>
+    </tr>
+  </table>
+
+  <div class="nota">
+    <strong>Nota:</strong> los valores de autonomía y consumo son referencias generales con fines educativos; varían según marca, modelo y condiciones de uso.
+  </div>
+
+</section>
+
+<footer>
+  Sitio informativo y educativo sobre tipos de vehículos.
+</footer>
+
+</body>
+</html>

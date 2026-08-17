@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tipos de Carros | Consejos</title>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+
+<style>
+  :root{
+    --azul-oscuro:#0f1b2b;
+    --azul:#1f3a5f;
+    --verde:#2e9e5b;
+    --naranja:#ff6b35;
+    --gris-claro:#f4f6f8;
+    --texto:#22303f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:'Segoe UI', Arial, sans-serif;
+    color:var(--texto);
+    background:var(--gris-claro);
+    line-height:1.6;
+  }
+  header{
+    background:var(--azul-oscuro);
+    color:#fff;
+    padding:18px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+  }
+  header h1{font-size:1.5rem; letter-spacing:.5px;}
+  header h1 span{color:var(--verde);}
+  nav a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:26px;
+    font-weight:500;
+    transition:color .2s;
+  }
+  nav a:hover{color:var(--verde);}
+
+  .titulo-pagina{
+    text-align:center;
+    padding:50px 5% 10px;
+  }
+  .titulo-pagina h2{color:var(--azul); font-size:2.1rem; margin-bottom:10px;}
+  .titulo-pagina p{color:#5a6675; max-width:650px; margin:0 auto;}
+
+  section.contenido{
+    max-width:1000px;
+    margin:0 auto;
+    padding:40px 5% 30px;
+  }
+
+  .perfil{
+    background:#fff;
+    border-radius:10px;
+    box-shadow:0 4px 14px rgba(0,0,0,.08);
+    padding:24px 28px;
+    margin-bottom:22px;
+    display:flex;
+    gap:20px;
+    align-items:flex-start;
+  }
+  .perfil .icono{
+    font-size:2.2rem;
+    flex-shrink:0;
+    width:56px;
+    height:56px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:var(--gris-claro);
+  }
+  .perfil h4{color:var(--azul-oscuro); margin-bottom:6px; font-size:1.15rem;}
+  .perfil p.desc{color:#5a6675; font-size:.93rem; margin-bottom:10px;}
+  .perfil .recomendacion{
+    display:inline-block;
+    font-size:.82rem;
+    font-weight:700;
+    padding:5px 14px;
+    border-radius:20px;
+    margin-top:4px;
+  }
+  .recomendacion.combustion{background:#ffe3d6; color:#b8451a;}
+  .recomendacion.electrico{background:#d9f2e2; color:#1c7a42;}
+  .recomendacion.hibrido{background:#dde6f5; color:#2c4e85;}
+
+  h3.subtitulo{
+    font-size:1.5rem;
+    color:var(--azul);
+    text-align:center;
+    margin:55px 0 25px;
+  }
+
+  .checklist{
+    background:#fff;
+    border-radius:10px;
+    box-shadow:0 4px 14px rgba(0,0,0,.08);
+    padding:30px 32px;
+    margin-bottom:50px;
+  }
+  .checklist ol{
+    padding-left:20px;
+  }
+  .checklist li{
+    margin-bottom:14px;
+    color:#3d4a58;
+    font-size:.95rem;
+  }
+  .checklist li strong{color:var(--azul);}
+
+  footer{
+    background:var(--azul-oscuro);
+    color:#c7d0da;
+    text-align:center;
+    padding:22px 5%;
+    font-size:.88rem;
+  }
+
+  @media(max-width:600px){
+    header{flex-direction:column; gap:10px;}
+    .perfil{flex-direction:column; align-items:center; text-align:center;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Guía<span>Auto</span></h1>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="comparacion.html">Comparación</a>
+    <a href="consejos.html">Consejos</a>
+  </nav>
+</header>
+
+<div class="titulo-pagina">
+  <h2>¿Cuál se adapta mejor a ti?</h2>
+  <p>Estos consejos te ayudan a orientar tu elección según tu forma de vida, no a decidir por ti.</p>
+</div>
+
+<section class="contenido">
+
+  <div class="perfil">
+    <div class="icono">🏙️</div>
+    <div>
+      <h4>Uso principalmente urbano, trayectos cortos</h4>
+      <p class="desc">Si la mayoría de tus recorridos son dentro de la ciudad (menos de 40-50 km al día) y tienes posibilidad de cargar en casa o el trabajo, la autonomía limitada de un eléctrico deja de ser un problema y aprovechas al máximo su bajo costo de operación.</p>
+      <span class="recomendacion electrico">Sugerido: Eléctrico</span>
+    </div>
+  </div>
+
+  <div class="perfil">
+    <div class="icono">🛣️</div>
+    <div>
+      <h4>Viajas seguido entre ciudades o zonas rurales</h4>
+      <p class="desc">Si haces trayectos largos con frecuencia y no siempre hay puntos de carga confiables en tu ruta, la posibilidad de repostar en minutos en cualquier estación resulta más práctica.</p>
+      <span class="recomendacion combustion">Sugerido: Combustión</span>
+    </div>
+  </div>
+
+  <div class="perfil">
+    <div class="icono">⚖️</div>
+    <div>
+      <h4>Buscas un punto intermedio</h4>
+      <p class="desc">Si quieres reducir el consumo de combustible y las emisiones, pero no tienes acceso constante a un punto de carga o haces trayectos mixtos (ciudad y carretera), un híbrido ofrece ese equilibrio sin depender de infraestructura de carga.</p>
+      <span class="recomendacion hibrido">Sugerido: Híbrido</span>
+    </div>
+  </div>
+
+  <div class="perfil">
+    <div class="icono">💰</div>
+    <div>
+      <h4>El presupuesto inicial es tu principal limitante</h4>
+      <p class="desc">Los eléctricos e híbridos suelen tener un precio de compra más alto. Si tu prioridad es minimizar el desembolso inicial, un combustión bien mantenido sigue siendo la opción más accesible de entrada.</p>
+      <span class="recomendacion combustion">Sugerido: Combustión</span>
+    </div>
+  </div>
+
+  <div class="perfil">
+    <div class="icono">🌱</div>
+    <div>
+      <h4>El impacto ambiental es tu prioridad número uno</h4>
+      <p class="desc">Si además tienes acceso a electricidad de fuentes limpias o renovables para cargar, un eléctrico maximiza la reducción de tu huella de carbono frente a las otras dos opciones.</p>
+      <span class="recomendacion electrico">Sugerido: Eléctrico</span>
+    </div>
+  </div>
+
+  <div class="perfil">
+    <div class="icono">🔧</div>
+    <div>
+      <h4>Prefieres mantenimiento simple y económico</h4>
+      <p class="desc">Si valoras poder llevar tu carro a cualquier taller cercano sin depender de talleres especializados en sistemas eléctricos o híbridos, el combustión sigue teniendo la red de soporte más amplia y económica.</p>
+      <span class="recomendacion combustion">Sugerido: Combustión</span>
+    </div>
+  </div>
+
+  <h3 class="subtitulo">Antes de decidir, hazte estas preguntas</h3>
+  <div class="checklist">
+    <ol>
+      <li><strong>¿Cuántos kilómetros recorro al día?</strong> Trayectos cortos favorecen eléctricos; distancias largas y frecuentes favorecen combustión o híbridos.</li>
+      <li><strong>¿Tengo dónde cargar cerca de casa o trabajo?</strong> Sin un punto de carga accesible, un eléctrico se vuelve poco práctico.</li>
+      <li><strong>¿Cuánto puedo invertir al inicio vs. a largo plazo?</strong> Los eléctricos cuestan más al comprar pero suelen ahorrar más en el uso diario.</li>
+      <li><strong>¿Qué tan importante es para mí el impacto ambiental?</strong> Si es una prioridad alta, inclina la balanza hacia eléctrico o híbrido.</li>
+      <li><strong>¿Qué tan fácil es conseguir mantenimiento donde vivo?</strong> Zonas con poca infraestructura especializada favorecen la combustión tradicional.</li>
+    </ol>
+  </div>
+
+</section>
+
+<footer>
+  Sitio informativo y educativo sobre tipos de vehículos.
+</footer>
+
+</body>
+</html>

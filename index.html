@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tipos de Carros | Inicio</title>
+
+<!-- ========================================================= -->
+<!-- GOOGLE ANALYTICS 4 (GA4)                                   -->
+<!-- Reemplaza G-XXXXXXXXXX por tu ID de medición real          -->
+<!-- ========================================================= -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+
+<style>
+  :root{
+    --azul-oscuro:#0f1b2b;
+    --azul:#1f3a5f;
+    --verde:#2e9e5b;
+    --naranja:#ff6b35;
+    --gris-claro:#f4f6f8;
+    --texto:#22303f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:'Segoe UI', Arial, sans-serif;
+    color:var(--texto);
+    background:var(--gris-claro);
+    line-height:1.6;
+  }
+  header{
+    background:var(--azul-oscuro);
+    color:#fff;
+    padding:18px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+  }
+  header h1{font-size:1.5rem; letter-spacing:.5px;}
+  header h1 span{color:var(--verde);}
+  nav a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:26px;
+    font-weight:500;
+    transition:color .2s;
+  }
+  nav a:hover{color:var(--verde);}
+
+  .hero{
+    background:linear-gradient(rgba(15,27,43,.78), rgba(15,27,43,.78)),
+      url('https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1400&q=80') center/cover;
+    color:#fff;
+    text-align:center;
+    padding:100px 5%;
+  }
+  .hero h2{font-size:2.4rem; margin-bottom:16px;}
+  .hero p{font-size:1.1rem; max-width:650px; margin:0 auto 10px;}
+
+  section.contenido{
+    max-width:1100px;
+    margin:0 auto;
+    padding:65px 5%;
+  }
+  section.contenido h3{
+    font-size:1.7rem;
+    margin-bottom:12px;
+    color:var(--azul);
+    text-align:center;
+  }
+  section.contenido p.intro{
+    max-width:700px;
+    margin:0 auto 40px;
+    color:#4a5a6a;
+    text-align:center;
+  }
+
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(260px,1fr));
+    gap:26px;
+  }
+  .card{
+    background:#fff;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 14px rgba(0,0,0,.08);
+    transition:transform .2s;
+  }
+  .card:hover{transform:translateY(-6px);}
+  .card img{width:100%; height:170px; object-fit:cover;}
+  .card-body{padding:20px;}
+  .card-body h4{margin-bottom:8px; color:var(--azul-oscuro); display:flex; align-items:center; gap:8px;}
+  .card-body p{font-size:.92rem; color:#5a6675;}
+  .tag{
+    display:inline-block;
+    font-size:.75rem;
+    font-weight:700;
+    padding:3px 10px;
+    border-radius:20px;
+    margin-bottom:10px;
+  }
+  .tag.combustion{background:#ffe3d6; color:#b8451a;}
+  .tag.electrico{background:#d9f2e2; color:#1c7a42;}
+  .tag.hibrido{background:#dde6f5; color:#2c4e85;}
+
+  .cta-box{
+    background:#fff;
+    border-radius:10px;
+    padding:35px;
+    text-align:center;
+    margin-top:50px;
+    box-shadow:0 4px 14px rgba(0,0,0,.06);
+  }
+  .cta-box h4{color:var(--azul); margin-bottom:10px;}
+  .cta-box a{
+    display:inline-block;
+    margin-top:14px;
+    background:var(--verde);
+    color:#fff;
+    padding:12px 28px;
+    border-radius:6px;
+    text-decoration:none;
+    font-weight:600;
+    transition:background .2s;
+  }
+  .cta-box a:hover{background:#25824b;}
+
+  footer{
+    background:var(--azul-oscuro);
+    color:#c7d0da;
+    text-align:center;
+    padding:22px 5%;
+    margin-top:40px;
+    font-size:.88rem;
+  }
+
+  @media(max-width:600px){
+    header{flex-direction:column; gap:10px;}
+    .hero h2{font-size:1.9rem;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Guía<span>Auto</span></h1>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="comparacion.html">Comparación</a>
+    <a href="consejos.html">Consejos</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Combustión, eléctricos e híbridos: ¿cuál es cuál?</h2>
+  <p>Un espacio informativo y educativo para entender las diferencias, ventajas y desventajas de cada tipo de motor, y elegir con conocimiento el que mejor se adapte a tu estilo de vida.</p>
+</section>
+
+<section class="contenido">
+  <h3>Tres tecnologías, tres formas de moverse</h3>
+  <p class="intro">Cada tipo de vehículo funciona bajo un principio distinto de generación de energía. Conocer sus bases te ayuda a entender por qué se comportan diferente en consumo, mantenimiento y uso diario.</p>
+
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=500&q=80" alt="Motor de combustión">
+      <div class="card-body">
+        <span class="tag combustion">Combustión</span>
+        <h4>🔥 A Combustión</h4>
+        <p>Funcionan quemando gasolina o diésel en un motor interno. Es la tecnología más extendida y con mayor infraestructura de soporte (talleres, estaciones de servicio).</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=500&q=80" alt="Carro eléctrico cargando">
+      <div class="card-body">
+        <span class="tag electrico">Eléctrico</span>
+        <h4>⚡ Eléctricos</h4>
+        <p>Se mueven gracias a un motor eléctrico alimentado por baterías recargables. No generan emisiones directas y su mecánica es más simple.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1620891549027-942fdc95d3f5?auto=format&fit=crop&w=500&q=80" alt="Carro híbrido">
+      <div class="card-body">
+        <span class="tag hibrido">Híbrido</span>
+        <h4>🔋 Híbridos</h4>
+        <p>Combinan un motor de combustión con uno eléctrico, buscando aprovechar lo mejor de ambos mundos: autonomía y menor consumo.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="cta-box">
+    <h4>¿Quieres ver las ventajas y desventajas de cada uno en detalle?</h4>
+    <p>Revisa la comparación completa punto por punto.</p>
+    <a href="comparacion.html">Ir a la comparación →</a>
+  </div>
+</section>
+
+<footer>
+  Sitio informativo y educativo sobre tipos de vehículos.
+</footer>
+
+</body>
+</html>
